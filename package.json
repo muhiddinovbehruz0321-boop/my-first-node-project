@@ -1,0 +1,10 @@
+{
+  "name": "my-first-node-project",
+  "version": "1.0.0",
+  "description": "My first Node.js project",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "type": "commonjs"
+}
