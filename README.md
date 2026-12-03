@@ -53,3 +53,9 @@ Ikkala usulda ishga tushirish ham terminalda bir xil ma'lumotni chiqaradi.
 
 - Muallif: Behruz Muhiddinov
 - Akademiya: IT LIVE ACADEMY
+
+## Brauzerda ko'rish
+
+Loyiha sahifasi GitHub Pages orqali ochiladi va `main` branch'ga o'zgarishlar push qilinganda avtomatik yangilanadi:
+
+https://muhiddinovbehruz0321-boop.github.io/my-first-node-project/
